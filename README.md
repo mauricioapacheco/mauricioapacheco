@@ -11,7 +11,7 @@ Desenvolvedor Full Stack Sênior com mais de 24 anos de experiência em desenvol
 
 <p align="center">
 
-<a href="https://www.linkedin.com/in/mauricioapacheco/" target="_blank" rel="noopener noreferrer">
+<a href="https://www.linkedin.com/in/mauricio-a-pacheco/" target="_blank" rel="noopener noreferrer">
   <img src="https://img.shields.io/badge/LinkedIn-Maurício%20Pacheco-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 
@@ -279,7 +279,7 @@ Aplicação para consultas e análise de dados relacionais e não relacionais.
   <img src="https://img.shields.io/badge/E--mail-mauricio@casadaweb.net-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"/>
 </a>
 
-<a href="https://www.linkedin.com/in/mauricioapacheco/" target="_blank" rel="noopener noreferrer">
+<a href="https://www.linkedin.com/in/mauricio-a-pacheco/" target="_blank" rel="noopener noreferrer">
   <img src="https://img.shields.io/badge/LinkedIn-Maurício%20Pacheco-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 
