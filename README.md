@@ -237,7 +237,9 @@ Acervo histórico de **100 projetos**, incluindo sistemas comerciais, portais e 
 
 **Stack:** PHP, MySQL, JavaScript, HTML, CSS e AJAX.
 
-[Ver projetos](https://github.com/mauricioapacheco/PHP-Projects-Portfolio)
+**Portfólio documental público • Código-fonte privado**
+
+[Ver portfólio documental](https://github.com/mauricioapacheco/PHP-Projects-Portfolio-Public)
 
 ### 🌐 Portfólio ASP Clássico — Casa da Web (2003–2011)
 
@@ -245,7 +247,9 @@ Acervo histórico com **28 projetos** de sites, sistemas e aplicações web.
 
 **Stack:** ASP Clássico, VBScript, HTML, CSS e JavaScript.
 
-[Ver projetos](https://github.com/mauricioapacheco/ASP-Classic-Portfolio)
+**Portfólio documental público • Código-fonte privado**
+
+[Ver portfólio documental](https://github.com/mauricioapacheco/ASP-Classic-Portfolio-Public)
 
 ### 🛒 Sistema e-Bella
 
