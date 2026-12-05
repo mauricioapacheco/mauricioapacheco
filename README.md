@@ -1,5 +1,5 @@
 
-<h1 align="center">Olá, eu sou Maurício Andrade Pacheco 👋</h1>
+<h1 align="center">Olá, eu sou Maurício Andrade Pacheco :wave:</h1>
 
 <h3 align="center">
 Analista e Desenvolvedor de Sistemas • Full Stack
@@ -35,7 +35,7 @@ Desenvolvedor Full Stack Sênior com mais de 24 anos de experiência em desenvol
 
 ---
 
-## 👨‍💻 Sobre mim
+## :man_technologist: Sobre mim
 
 Sou Desenvolvedor Full Stack Sênior com mais de **24 anos de experiência** na construção de soluções web robustas, escaláveis e de alta performance.
 
@@ -45,7 +45,7 @@ Também possuo experiência com liderança técnica, orientação de desenvolved
 
 ---
 
-## 💼 Atuação profissional
+## :briefcase: Atuação profissional
 
 - Desenvolvimento de sistemas web e APIs
 - Desenvolvimento front-end e back-end
@@ -59,7 +59,7 @@ Também possuo experiência com liderança técnica, orientação de desenvolved
 
 ---
 
-## 🚀 Tecnologias que uso
+## :rocket: Tecnologias que uso
 
 ### Front-end
 
@@ -120,7 +120,7 @@ Tecnologias relacionadas ao contexto histórico de aplicações ricas para Inter
 
 ---
 
-## 📚 Tecnologias que estou estudando
+## :books: Tecnologias que estou estudando
 
 <p>
   <img src="https://skillicons.dev/icons?i=python,react,nextjs" alt="Tecnologias em estudo"/>
@@ -128,7 +128,7 @@ Tecnologias relacionadas ao contexto histórico de aplicações ricas para Inter
 
 ---
 
-## 🎓 Formação acadêmica
+## :mortar_board: Formação acadêmica
 
 ### Mestrado em Direção Estratégica em Engenharia de Software
 Universidad Europea del Atlántico  
@@ -148,7 +148,7 @@ Conclusão: Novembro de 2011
 
 ---
 
-## 📖 Cursos
+## :book: Cursos
 
 ### Programador Full Stack
 SENAI / FIERGS – Panambi/RS  
@@ -156,7 +156,7 @@ Conclusão: Março de 2024
 
 ---
 
-## 📊 Estatísticas do GitHub
+## :bar_chart: Estatísticas do GitHub
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mauricioapacheco&theme=github_dark" alt="Resumo do GitHub" width="650"/>
@@ -173,7 +173,7 @@ Conclusão: Março de 2024
 </p>
 
 <details>
-<summary>📈 Ver gráfico detalhado de atividade</summary>
+<summary>:chart_with_upwards_trend: Ver gráfico detalhado de atividade</summary>
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=mauricioapacheco&theme=github-compact" alt="Gráfico de atividade no GitHub"/>
@@ -183,7 +183,7 @@ Conclusão: Março de 2024
 
 ---
 
-## 📂 Principais projetos
+## :open_file_folder: Principais projetos
 
 ### <img src="assets/casadaweb-icon.png" width="24" height="24" alt="Casa da Web"> Casa da Web ERP — Projeto Principal
 
@@ -195,7 +195,7 @@ Conclusão: Março de 2024
 
 [Ver portfólio público](https://github.com/mauricioapacheco/CasaDaWebERP-Portfolio) • [Site oficial](https://casadaweb.net)
 
-### ⚖️ TJ Digital — Sistema de Gestão Processual (.NET 10)
+### :scales: TJ Digital — Sistema de Gestão Processual (.NET 10)
 
 Projeto demonstrativo e fictício de gestão processual para Tribunal de Justiça, com cadastro e consulta de processos, movimentações processuais, audiências, dashboard e API REST.
 
@@ -211,7 +211,7 @@ Plataforma Full Stack com CRM, APIs, automação de operações e aplicações w
 
 [Ver portfólio](https://github.com/mauricioapacheco/MaestroDaRoleta-Portfolio) • [Site oficial](https://maestrodaroleta.vip)
 
-### 🚌 Travel Bus — TCC em Silverlight (2011)
+### :bus: Travel Bus — TCC em Silverlight (2011)
 
 Projeto acadêmico de graduação em Ciência da Computação, desenvolvido em 2011, com foco na consulta de viagens rodoviárias utilizando tecnologias RIA.
 
@@ -223,7 +223,7 @@ O acervo preserva a monografia original, artigo acadêmico, apresentação e ima
 
 [Ver TCC e documentação](https://github.com/mauricioapacheco/TCC-Silverlight-Viagens-Rodoviarias)
 
-### 🎧 Felpano Player
+### :headphones: Felpano Player
 
 Player web com biblioteca MP3 local, autenticação, playlists e interface responsiva.
 
@@ -231,7 +231,7 @@ Player web com biblioteca MP3 local, autenticação, playlists e interface respo
 
 [Ver projeto](https://github.com/mauricioapacheco/Felpano-Player-Portfolio)
 
-### 🐘 Portfólio PHP — Casa da Web (2003–2011)
+### :elephant: Portfólio PHP — Casa da Web (2003–2011)
 
 Acervo histórico de **100 projetos**, incluindo sistemas comerciais, portais e aplicações web.
 
@@ -241,7 +241,7 @@ Acervo histórico de **100 projetos**, incluindo sistemas comerciais, portais e 
 
 [Ver portfólio documental](https://github.com/mauricioapacheco/PHP-Projects-Portfolio-Public)
 
-### 🌐 Portfólio ASP Clássico — Casa da Web (2003–2011)
+### :globe_with_meridians: Portfólio ASP Clássico — Casa da Web (2003–2011)
 
 Acervo histórico com **28 projetos** de sites, sistemas e aplicações web.
 
@@ -251,13 +251,13 @@ Acervo histórico com **28 projetos** de sites, sistemas e aplicações web.
 
 [Ver portfólio documental](https://github.com/mauricioapacheco/ASP-Classic-Portfolio-Public)
 
-### 🛒 Sistema e-Bella
+### :shopping_cart: Sistema e-Bella
 
 Sistema web e mobile integrado ao ERP da empresa.
 
 [Ver projeto](https://github.com/mauricioapacheco/eBella-ERP-Sales)
 
-### ☕ Sistema Java Desktop
+### :coffee: Sistema Java Desktop
 
 Aplicação desktop com autenticação, cadastros e integração com banco de dados.
 
@@ -265,7 +265,7 @@ Aplicação desktop com autenticação, cadastros e integração com banco de da
 
 [Ver projeto](https://github.com/mauricioapacheco/Java-Swing-MySQL-Desktop)
 
-### 🎫 TicketFlow
+### :ticket: TicketFlow
 
 Aplicação para consultas e análise de dados relacionais e não relacionais.
 
@@ -275,7 +275,7 @@ Aplicação para consultas e análise de dados relacionais e não relacionais.
 
 ---
 
-## 📫 Contato
+## :mailbox: Contato
 
 <p align="center">
 
